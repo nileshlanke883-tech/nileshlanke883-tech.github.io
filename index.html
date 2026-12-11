@@ -1,56 +1,146 @@
-<!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE html><html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Nilesh Lanke — Data Analyst and Data Science Fresher Portfolio">
-<title>Nilesh Lanke | Data Analyst & Data Science Portfolio</title>
-<style>
+<title>Nilesh Lanke | Data Analyst & Data Science Portfolio</title><style>
 :root{--navy:#10243a;--blue:#2563eb;--cyan:#06b6d4;--ink:#172033;--muted:#64748b;--bg:#f5f8fc;--white:#fff;--line:#e2e8f0}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
-a{color:inherit;text-decoration:none}.wrap{width:min(1100px,92%);margin:auto}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1100px,92%);margin:auto}
 header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
-nav{height:68px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;color:var(--navy);font-size:1.15rem}.brand span{color:var(--blue)}
-.links{display:flex;gap:22px;font-size:.92rem;color:#475569}.links a:hover{color:var(--blue)}
+nav{height:68px;display:flex;align-items:center;justify-content:space-between}
+.brand{font-weight:800;color:var(--navy);font-size:1.15rem}
+.brand span{color:var(--blue)}
+.links{display:flex;gap:22px;font-size:.92rem;color:#475569}
+.links a:hover{color:var(--blue)}
 .hero{background:linear-gradient(120deg,#10243a 0%,#163d67 60%,#126b85 100%);color:white;padding:88px 0 82px}
 .eyebrow{text-transform:uppercase;letter-spacing:2px;color:#a5e9f4;font-size:.78rem;font-weight:700}
-.hero h1{font-size:clamp(2.4rem,6vw,4.3rem);line-height:1.08;margin:15px 0}.hero h1 span{color:#8ee3f0}
+.hero h1{font-size:clamp(2.4rem,6vw,4.3rem);line-height:1.08;margin:15px 0}
+.hero h1 span{color:#8ee3f0}
 .hero p{max-width:690px;color:#dbeafe;font-size:1.12rem}
-.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{padding:11px 18px;border-radius:9px;font-weight:700;display:inline-block}.primary{background:#fff;color:var(--navy)}.secondary{border:1px solid #b7d8ee;color:white}
-section{padding:68px 0}.section-title{font-size:2rem;color:var(--navy);margin:0 0 8px}.sub{color:var(--muted);margin:0 0 28px}
-.about{display:grid;grid-template-columns:1.5fr 1fr;gap:28px;align-items:start}.panel,.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 8px 24px rgba(15,35,60,.04)}
-.quick{display:grid;grid-template-columns:1fr 1fr;gap:12px}.quick div{padding:15px;border-radius:12px;background:#f1f6fc}.quick strong{display:block;color:var(--blue);font-size:1.1rem}
-.skills{display:flex;flex-wrap:wrap;gap:10px}.tag{background:#eaf2ff;color:#1d4ed8;border:1px solid #d8e7ff;padding:8px 13px;border-radius:999px;font-size:.92rem;font-weight:600}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.card h3{color:var(--navy);margin:0 0 8px}.card p{color:var(--muted);margin:0 0 14px}.label{font-size:.75rem;text-transform:uppercase;letter-spacing:1px;color:#0891b2;font-weight:800}
-.card a.link{color:var(--blue);font-weight:700}.note{font-size:.85rem;color:#64748b}
-.contact{background:#10243a;color:white;border-radius:20px;padding:32px}.contact h2{margin-top:0}.contact p{color:#dbeafe}.contact a{color:#a5e9f4;font-weight:700}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{padding:11px 18px;border-radius:9px;font-weight:700;display:inline-block}
+.primary{background:#fff;color:var(--navy)}
+.secondary{border:1px solid #b7d8ee;color:white}
+section{padding:68px 0}
+.section-title{font-size:2rem;color:var(--navy);margin:0 0 8px}
+.sub{color:var(--muted);margin:0 0 28px}
+.about{display:grid;grid-template-columns:1.5fr 1fr;gap:28px;align-items:start}
+.panel,.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 8px 24px rgba(15,35,60,.04)}
+.quick{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.quick div{padding:15px;border-radius:12px;background:#f1f6fc}
+.quick strong{display:block;color:var(--blue);font-size:1.1rem}
+.skills{display:flex;flex-wrap:wrap;gap:10px}
+.tag{background:#eaf2ff;color:#1d4ed8;border:1px solid #d8e7ff;padding:8px 13px;border-radius:999px;font-size:.92rem;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.card h3{color:var(--navy);margin:0 0 8px}
+.card p{color:var(--muted);margin:0 0 14px}
+.label{font-size:.75rem;text-transform:uppercase;letter-spacing:1px;color:#0891b2;font-weight:800}
+.card a.link{color:var(--blue);font-weight:700}
+.note{font-size:.85rem;color:#64748b}
+.contact{background:#10243a;color:white;border-radius:20px;padding:32px}
+.contact h2{margin-top:0}
+.contact p{color:#dbeafe}
+.contact a{color:#a5e9f4;font-weight:700}
 footer{text-align:center;padding:24px;color:#64748b;font-size:.88rem}
 @media(max-width:720px){.links{gap:10px;font-size:.8rem}.about,.grid{grid-template-columns:1fr}.hero{padding:65px 0}.quick{grid-template-columns:1fr 1fr}}
 @media(max-width:480px){.links a:nth-child(2),.links a:nth-child(3){display:none}.quick{grid-template-columns:1fr}}
-</style>
-</head>
-<body>
-<header><div class="wrap"><nav><a class="brand" href="#">NILESH <span>LANKE</span></a><div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></nav></div></header>
-<main>
-<section class="hero"><div class="wrap">
+</style></head><body><header>
+<div class="wrap">
+<nav>
+<a class="brand" href="#">NILESH <span>LANKE</span></a>
+<div class="links">
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+</div>
+</header><main><section class="hero">
+<div class="wrap">
 <div class="eyebrow">Data Analyst • Data Science Fresher</div>
 <h1>Turning data into<br><span>meaningful insights.</span></h1>
 <p>Hello, I'm Nilesh Lanke. I am building my career in Data Analytics and Data Science, with hands-on learning in Python, SQL, Excel, Power BI, statistics and machine learning.</p>
-<div class="actions"><a class="btn primary" href="#projects">Explore My Projects</a><a class="btn secondary" href="https://www.linkedin.com/in/nilesh-balasaheb-lanke-9584a9420" target="_blank" rel="noopener">Connect on LinkedIn</a></div>
-</div></section>
-<section id="about"><div class="wrap"><h2 class="section-title">About Me</h2><p class="sub">A curious learner focused on analytics, problem-solving and continuous improvement.</p>
-<div class="about"><div class="panel"><p>I am a B.Sc. Chemistry graduate (2023), currently developing technical and analytical skills for opportunities in Data Analytics and Data Science. I enjoy working with data, exploring patterns, building dashboards and learning practical machine-learning workflows.</p><p>My goal is to contribute to data-driven decisions while continuing to grow as an analyst and data science professional.</p></div>
-<div class="quick"><div><strong>2023</strong><span>B.Sc. Chemistry</span></div><div><strong>Python</strong><span>Data analysis & ML</span></div><div><strong>Power BI</strong><span>Interactive dashboards</span></div><div><strong>SQL</strong><span>Data querying</span></div></div></div>
-</div></section>
-<section id="skills"><div class="wrap"><h2 class="section-title">Technical Skills</h2><p class="sub">Tools and concepts I am learning and applying in projects.</p>
-<div class="skills"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Advanced Excel</span><span class="tag">Power BI</span><span class="tag">Tableau</span><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">Matplotlib</span><span class="tag">Seaborn</span><span class="tag">Statistics</span><span class="tag">Machine Learning</span><span class="tag">Random Forest</span><span class="tag">K-Means Clustering</span><span class="tag">Generative AI</span></div>
-</div></section>
-<section id="projects"><div class="wrap"><h2 class="section-title">Featured Projects</h2><p class="sub">Selected projects demonstrating data analysis, machine learning and application development.</p>
-<div class="grid">
-<article class="card"><div class="label">Machine Learning • Data Analytics</div><h3>AI SaaS Customer Churn Analytics</h3><p>Customer churn analytics project using Python and machine learning. Includes exploratory analysis, customer segmentation with K-Means, a Random Forest churn model and a Power BI dashboard for exploring churn metrics.</p><p class="note">Tools: Python, Pandas, Scikit-learn, K-Means, Random Forest, Power BI</p><a class="link" href="https://github.com/nileshlanke883-tech/AI-Saas_Customer_Churn_Analytics" target="_blank" rel="noopener">View GitHub Repository →</a></article>
-<article class="card"><div class="label">Python • Streamlit • AI Prototype</div><h3>Smart Calendar AI</h3><p>A Streamlit-based smart calendar prototype. The project explores calendar event management and Google Calendar API integration.</p><p class="note">Tools: Python, Streamlit, Google Calendar API</p><span class="note">Status: Prototype; Google Calendar OAuth integration is in progress.</span></article>
-</div></div></section>
-<section id="contact"><div class="wrap"><div class="contact"><h2>Let's Connect</h2><p>I am open to entry-level opportunities, internships and learning collaborations in Data Analytics and Data Science.</p><p><a href="https://www.linkedin.com/in/nilesh-balasaheb-lanke-9584a9420" target="_blank" rel="noopener">LinkedIn Profile</a> &nbsp;•&nbsp; <a href="https://github.com/nileshlanke883-tech" target="_blank" rel="noopener">GitHub Profile</a></p><p class="note">Add your professional email and resume download link here before publishing.</p></div></div></section>
-</main>
-<footer>© 2026 Nilesh Lanke • Data Analyst & Data Science Portfolio</footer>
-</body></html>
+<div class="actions">
+<a class="btn primary" href="#projects">Explore My Projects</a>
+<a class="btn secondary" href="https://www.linkedin.com/in/nilesh-balasaheb-lanke-9584a9420" target="_blank" rel="noopener">Connect on LinkedIn</a>
+</div>
+</div>
+</section><section id="about">
+<div class="wrap">
+<h2 class="section-title">About Me</h2>
+<p class="sub">A curious learner focused on analytics, problem-solving and continuous improvement.</p><div class="about">
+<div class="panel">
+<p>I am a B.Sc. Chemistry graduate (2023), currently developing technical and analytical skills for opportunities in Data Analytics and Data Science. I enjoy working with data, exploring patterns, building dashboards and learning practical machine-learning workflows.</p>
+<p>My goal is to contribute to data-driven decisions while continuing to grow as an analyst and data science professional.</p>
+</div><div class="quick">
+<div><strong>2023</strong><span>B.Sc. Chemistry</span></div>
+<div><strong>Python</strong><span>Data analysis & ML</span></div>
+<div><strong>Power BI</strong><span>Interactive dashboards</span></div>
+<div><strong>SQL</strong><span>Data querying</span></div>
+</div>
+</div>
+</div>
+</section><section id="skills">
+<div class="wrap">
+<h2 class="section-title">Technical Skills</h2>
+<p class="sub">Tools and concepts I am learning and applying in projects.</p><div class="skills">
+<span class="tag">Python</span>
+<span class="tag">SQL</span>
+<span class="tag">Advanced Excel</span>
+<span class="tag">Power BI</span>
+<span class="tag">Tableau</span>
+<span class="tag">Pandas</span>
+<span class="tag">NumPy</span>
+<span class="tag">Matplotlib</span>
+<span class="tag">Seaborn</span>
+<span class="tag">Statistics</span>
+<span class="tag">Machine Learning</span>
+<span class="tag">Random Forest</span>
+<span class="tag">K-Means Clustering</span>
+<span class="tag">Generative AI</span>
+</div>
+</div>
+</section><section id="projects">
+<div class="wrap">
+<h2 class="section-title">Featured Projects</h2>
+<p class="sub">Selected projects demonstrating data analysis, machine learning and application development.</p><div class="grid"><article class="card">
+<div class="label">Machine Learning • Data Analytics</div>
+<h3>AI SaaS Customer Churn Analytics</h3>
+<p>Customer churn analytics project using Python and machine learning. Includes exploratory analysis, customer segmentation with K-Means, a Random Forest churn model and a Power BI dashboard for exploring churn metrics.</p>
+<p class="note">Tools: Python, Pandas, Scikit-learn, K-Means, Random Forest, Power BI</p>
+<a class="link" href="https://github.com/nileshlanke883-tech/AI-Saas_Customer_Churn_Analytics" target="_blank" rel="noopener">View GitHub Repository →</a>
+</article><article class="card">
+<div class="label">Python • Streamlit • AI Prototype</div>
+<h3>Smart Calendar AI</h3>
+<p>A Streamlit-based smart calendar prototype. The project explores calendar event management and Google Calendar API integration.</p>
+<p class="note">Tools: Python, Streamlit, Google Calendar API</p>
+<span class="note">Status: Prototype; Google Calendar OAuth integration is in progress.</span>
+</article><article class="card">
+<div class="label">Artificial Intelligence • Web Development</div>
+<h3>Smart AI Chatbot</h3>
+<p>An AI-powered personal chatbot built using Python and Flask, integrated with Ollama Llama 3.2. It supports AI-generated responses, multiple chat sessions, saved chat history, voice input and text-to-speech output.</p>
+<p class="note">Technologies: Python, Flask, HTML, CSS, JavaScript, Ollama, Llama 3.2, Local Storage</p>
+<p class="note">Status: Completed — Local Development Version. Requires Ollama and the Llama 3.2 model.</p>
+<a class="link" href="https://github.com/nileshlanke883-tech/Smart-AI-Chatbot" target="_blank" rel="noopener">View GitHub Repository →</a>
+</article></div>
+</div>
+</section><section id="contact">
+<div class="wrap">
+<div class="contact">
+<h2>Let's Connect</h2>
+<p>I am open to entry-level opportunities, internships and learning collaborations in Data Analytics and Data Science.</p>
+<p>
+<a href="https://www.linkedin.com/in/nilesh-balasaheb-lanke-9584a9420" target="_blank" rel="noopener">LinkedIn Profile</a>
+&nbsp;•&nbsp;
+<a href="https://github.com/nileshlanke883-tech" target="_blank" rel="noopener">GitHub Profile</a>
+</p>
+<p class="note">Add your professional email and resume download link here before publishing.</p>
+</div>
+</div>
+</section></main><footer>© 2026 Nilesh Lanke • Data Analyst & Data Science Portfolio</footer></body>
+</html>
